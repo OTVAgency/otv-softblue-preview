@@ -1,0 +1,118 @@
+/* Soft light blue + glow override.
+   Palette and glow taken from OTVAgency/otv-agency-preview commit ed4d8ee
+   "Restyle the GitHub Pages preview to a light cyan palette." (Sep 22, 2026, 1:16 PM ET).
+   Colors, glows, shadows and gradients only. Layout, spacing and copy untouched. */
+:root {
+  --ink: #152026;
+  --ink-soft: #3c4c56;
+  --muted: #5a6a74;
+  --paper: #f3f7f8;
+  --paper-2: #e7f2f5;
+  --cyan: #48d0e8;
+  --cyan-ink: #0c6e84;
+  --cyan-ink-hover: #084e5e;
+  --shadow-sm: 0 8px 24px rgba(21, 32, 38, 0.06);
+  --shadow-md: 0 18px 44px rgba(21, 32, 38, 0.08);
+  --shadow-lg: 0 28px 64px rgba(21, 32, 38, 0.1);
+  --glow-cyan: 0 0 28px rgba(72, 208, 232, 0.45);
+
+  /* remap the live Slate Lagoon tokens */
+  --otv-surface: #f3f7f8;
+  --otv-surface-alt: #e7f2f5;
+  --otv-panel: #ffffff;
+  --otv-text: #152026;
+  --otv-text-secondary: #3c4c56;
+  --otv-heading: #152026;
+  --otv-link: #0c6e84;
+  --otv-accent: #0c6e84;
+  --otv-border: rgba(72, 208, 232, 0.55);
+  --otv-focus: #0c6e84;
+}
+
+html, body { background: var(--paper); color: var(--ink); }
+
+/* Header */
+.site-header { background: rgba(255, 255, 255, 0.94); border-bottom: 1px solid rgba(72, 208, 232, 0.35); }
+.brand { background: #ffffff; box-shadow: 0 0 18px rgba(72, 208, 232, 0.30); }
+.site-header nav a { color: var(--ink); }
+.site-header nav a:hover, .nav-menu summary { color: var(--cyan-ink); }
+.nav-menu-list { background: #ffffff; border-color: rgba(72, 208, 232, 0.55); box-shadow: var(--glow-cyan), var(--shadow-md); }
+.nav-menu-list a:hover { background: var(--paper-2); }
+.theme-toggle { border-color: rgba(72, 208, 232, 0.9); color: var(--cyan-ink); background: rgba(255, 255, 255, 0.55); }
+
+/* Buttons: cyan fill with glow */
+.button { background: var(--cyan); color: var(--ink); box-shadow: var(--glow-cyan); }
+.button:hover { background: var(--cyan-ink); color: #ffffff; box-shadow: 0 0 32px rgba(72, 208, 232, 0.55); }
+.button.secondary { background: transparent; color: var(--cyan-ink); border-color: rgba(72, 208, 232, 0.9); box-shadow: none; }
+
+/* Hero: light wash over the photo, dark ink text */
+.hero.dark {
+  --otv-text: #152026; --otv-text-secondary: #3c4c56; --otv-heading: #152026; --otv-link: #0c6e84; --otv-focus: #0c6e84;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image: linear-gradient(105deg, rgba(243, 247, 248, 0.94) 0%, rgba(243, 247, 248, 0.84) 46%, rgba(214, 240, 245, 0.72) 100%), url('wp-content/themes/otv-agency/assets/images/hero-bg.jpg');
+}
+.hero .hero-subhead { color: var(--ink-soft); }
+.hero .audience { color: var(--muted); }
+.hero .eyebrow, .hero.dark .eyebrow { color: var(--cyan-ink); }
+
+/* Section bands */
+.home-quote, .home-services, .home-process { border-block-color: rgba(72, 208, 232, 0.35); }
+.home-quote { background: linear-gradient(180deg, #ffffff 0%, var(--paper) 100%); }
+.home-services {
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(72, 208, 232, 0.22), transparent 60%),
+    linear-gradient(180deg, #ffffff 0%, var(--paper) 100%);
+}
+.home-quote .testimonial {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(72, 208, 232, 0.55);
+  box-shadow: var(--glow-cyan), 0 24px 50px rgba(21, 32, 38, 0.08);
+}
+.home-quote .testimonial blockquote p { color: var(--ink); }
+
+/* Service cards: cyan edge and soft glow */
+.service-card {
+  background: #ffffff;
+  border: 1px solid rgba(72, 208, 232, 0.4);
+  border-top: 2px solid var(--cyan);
+  box-shadow: var(--shadow-sm);
+}
+.service-card:hover { border-color: rgba(72, 208, 232, 0.85); box-shadow: var(--glow-cyan), var(--shadow-md); }
+.service-card h3 a { color: var(--cyan-ink); }
+.services-controls button { background: #ffffff; border-color: rgba(72, 208, 232, 0.9); color: var(--cyan-ink); box-shadow: 0 0 18px rgba(72, 208, 232, 0.30); }
+.services-controls button:hover:not(:disabled) { background: rgba(72, 208, 232, 0.16); }
+
+/* Process: light wash with a soft cyan glow from the left */
+.home-process {
+  --otv-surface: #f3f7f8; --otv-surface-alt: #e7f2f5; --otv-panel: #ffffff;
+  --otv-text: #152026; --otv-text-secondary: #3c4c56; --otv-heading: #152026;
+  --otv-link: #0c6e84; --otv-accent: #0c6e84; --otv-border: rgba(72, 208, 232, 0.55); --otv-focus: #0c6e84;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse 70% 50% at 0% 50%, rgba(72, 208, 232, 0.16), transparent 60%),
+    linear-gradient(180deg, rgba(243, 247, 248, 0.80), rgba(243, 247, 248, 0.92)),
+    url('wp-content/themes/otv-agency/assets/pixel/bg_hero.webp');
+}
+.home-process .steps li { border-top-color: rgba(72, 208, 232, 0.55); }
+
+/* Final CTA: light cyan band with glow, dark logo */
+.final-cta.dark {
+  --otv-text: #152026; --otv-text-secondary: #3c4c56; --otv-heading: #152026; --otv-link: #0c6e84; --otv-focus: #0c6e84;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(72, 208, 232, 0.22), transparent 60%),
+    linear-gradient(180deg, #ffffff 0%, var(--paper-2) 100%);
+  border-top: 1px solid rgba(72, 208, 232, 0.35);
+}
+.final-cta.dark .eyebrow { color: var(--cyan-ink); }
+.final-brand .lockup { filter: brightness(0) saturate(100%) invert(10%) sepia(12%) saturate(1400%) hue-rotate(160deg); }
+
+/* Footer */
+.site-footer { background: #ffffff; color: var(--ink-soft); border-top: 1px solid rgba(72, 208, 232, 0.4); }
+.footer-tag { color: var(--cyan-ink); }
+
+/* Override the live dark-section button colors */
+.dark .button, .hero.dark .button, .final-cta.dark .button { background: var(--cyan); color: var(--ink); box-shadow: var(--glow-cyan); }
+.dark .button:hover, .hero.dark .button:hover, .final-cta.dark .button:hover { background: var(--cyan-ink); color: #ffffff; box-shadow: 0 0 32px rgba(72, 208, 232, 0.55); }
