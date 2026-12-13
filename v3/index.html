@@ -134,6 +134,8 @@
 </script>
 <link rel="icon" href="assets/img/favicon-light.png" type="image/png">
 <link rel="stylesheet" href="style.css">
+<script>/* enable scroll reveals only when JS and IntersectionObserver are available */(function(){try{if('IntersectionObserver' in window){document.documentElement.classList.add('js-reveal')}}catch(e){}})();</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -208,7 +210,10 @@
         <p class="section-lead">OTV Agency offers five services: a Website Audit + Fix Plan, landing pages and starter websites, social media management, video editing and content creation, and branding, marketing and print. Automation is available as an add-on.</p>
       </div>
       <div class="services-visual">
-        <img class="services-v" src="assets/v-network-light.svg" width="560" height="560" alt="Glowing OTV V mark at the center of a connecting-dots network linking the five services: Audit, Web, Social, Video and Brand" loading="lazy" decoding="async">
+        <video class="services-v services-v-video" width="720" height="720" autoplay muted loop playsinline preload="metadata" poster="assets/video/v-web-poster-alpha.png" role="img" aria-label="Animated 3D OTV V mark surrounded by a slowly spinning cyan web with the labels Audit, Web, Social, Video and Brand" data-webm="assets/video/v-web-alpha-720.webm" data-mp4="assets/video/v-web-720.mp4">
+          <source src="assets/video/v-web-alpha-720.webm" type="video/webm; codecs=vp9">
+          <source src="assets/video/v-web-720.mp4" type="video/mp4">
+        </video>
       </div>
       </div>
       <div class="cards">
@@ -264,7 +269,7 @@
         <svg class="process-art" viewBox="0 0 960 360" role="img" aria-label="START. BRAND. GROW. shown as a glowing path that rises through three steps" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <linearGradient id="pg-line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#48d0e8" stop-opacity=".35"/><stop offset=".6" stop-color="#48d0e8"/><stop offset="1" stop-color="#0c6e84"/></linearGradient>
-<radialGradient id="pg-halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#48d0e8" stop-opacity=".6"/><stop offset="1" stop-color="#48d0e8" stop-opacity="0"/></radialGradient>
+<radialGradient id="pg-halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#48d0e8" stop-opacity=".48"/><stop offset="1" stop-color="#48d0e8" stop-opacity="0"/></radialGradient>
 <filter id="pg-blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
 </defs>
 <line x1="0" y1="0" x2="0" y2="360" stroke="#48d0e8" stroke-opacity=".10"/>
@@ -291,7 +296,7 @@
 <line x1="0" y1="240" x2="960" y2="240" stroke="#48d0e8" stroke-opacity=".10"/>
 <line x1="0" y1="300" x2="960" y2="300" stroke="#48d0e8" stroke-opacity=".10"/>
 <line x1="0" y1="360" x2="960" y2="360" stroke="#48d0e8" stroke-opacity=".10"/>
-<path d="M50,312 C330,322 560,118 910,124" fill="none" stroke="#48d0e8" stroke-width="16" stroke-opacity=".45" stroke-linecap="round" filter="url(#pg-blur)"/>
+<path d="M50,312 C330,322 560,118 910,124" fill="none" stroke="#48d0e8" stroke-width="16" stroke-opacity=".36" stroke-linecap="round" filter="url(#pg-blur)"/>
 <path d="M50,312 C330,322 560,118 910,124" fill="none" stroke="url(#pg-line)" stroke-width="5" stroke-linecap="round"/>
 <path d="M50,312 C330,322 560,118 910,124" fill="none" stroke="#fff" stroke-width="1.4" stroke-opacity=".9" stroke-linecap="round"/>
 <circle cx="165.1" cy="304.8" r="35" fill="url(#pg-halo)"/>
@@ -324,27 +329,27 @@
         <p class="section-lead">Short answers about what OTV Agency does, who it is for, and how to get started.</p>
       </div>
       <div class="faq-list">
-        <details class="faq-item" open>
+        <details class="faq-item">
           <summary><h3>What does OTV Agency do?</h3></summary>
           <p>OTV Agency is Cory Crawford’s creative + systems studio, offering creative work and systems that turn content into customers. Services include a Website Audit + Fix Plan, landing pages and starter websites, social media management, video editing and content creation, and branding, marketing and print. Automation is available as an add-on.</p>
         </details>
-        <details class="faq-item" open>
+        <details class="faq-item">
           <summary><h3>Who is OTV Agency for?</h3></summary>
           <p>OTV Agency is for local businesses, service providers and creators. Its landing pages and starter websites are a focused web presence for local service businesses, and its social media management covers content planning and posting for local businesses and nonprofits.</p>
         </details>
-        <details class="faq-item" open>
+        <details class="faq-item">
           <summary><h3>How do I get started with OTV Agency?</h3></summary>
           <p>Start by booking a strategy call, which is a 30-min video or phone call on weekdays with a short fit check first. The first step of the process, START, is a fit check to understand your business and what you need.</p>
         </details>
-        <details class="faq-item" open>
+        <details class="faq-item">
           <summary><h3>What is the OTV Agency process?</h3></summary>
           <p>The OTV Agency process is START. BRAND. GROW. START is a fit check to understand your business and what you need. BRAND means building the identity, website, or content around the scope agreed together. GROW means bringing the work into your launch, posting, and day-to-day systems.</p>
         </details>
-        <details class="faq-item" open>
+        <details class="faq-item">
           <summary><h3>What does the OTV Agency Website Audit + Fix Plan include?</h3></summary>
           <p>The Website Audit + Fix Plan is a closer look at a website that isn’t bringing in leads, with a prioritized fix list.</p>
         </details>
-        <details class="faq-item" open>
+        <details class="faq-item">
           <summary><h3>How can I contact OTV Agency?</h3></summary>
           <p>You can book a strategy call through the fit check at otv.agency/qualify, or email OTV Agency at info@otv.agency.</p>
         </details>
@@ -386,6 +391,156 @@
 <div class="sticky-cta" id="stickyCta"><a class="btn btn-primary" href="https://otv.agency/qualify/">Book a strategy call</a></div>
 <script>
 (function(){var b=document.getElementById('stickyCta');function f(){b.classList.toggle('show',window.scrollY>520)}window.addEventListener('scroll',f,{passive:true});f();})();
-<\/script>
+</script>
+<script>
+(function(){
+  var root=document.documentElement;
+  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!root.classList.contains('js-reveal') || reduce){ root.classList.remove('js-reveal'); return; }
+  var groups=[
+    ['.proof .quote', 90],
+    ['.services .section-head > *', 90],
+    ['.services .services-visual', 0],
+    ['.services .card', 80],
+    ['.services .addons', 0],
+    ['.process .section-head > *', 90],
+    ['.faq .section-head > *', 90],
+    ['.faq .faq-item', 70],
+    ['.final .final-inner > *', 90],
+    ['.site-footer .footer-inner > *', 90]
+  ];
+  var items=[];
+  groups.forEach(function(g){
+    var els=[].slice.call(document.querySelectorAll(g[0]));
+    els.forEach(function(el,i){ el.setAttribute('data-reveal',''); el.style.setProperty('--reveal-delay', (i*g[1])+'ms'); items.push(el); });
+  });
+  var proc=document.querySelector('.process');
+  if(proc){ proc.classList.add('proc-armed'); }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      en.target.classList.add('is-visible');
+      if(en.target===proc){ runProcess(proc); }
+      io.unobserve(en.target);
+    });
+  }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+  items.forEach(function(el){ io.observe(el); });
+  if(proc){ io.observe(proc); }
+  // safety: anything already above the fold after load that never fired
+  window.addEventListener('load', function(){ setTimeout(function(){
+    items.concat(proc?[proc]:[]).forEach(function(el){ var r=el.getBoundingClientRect(); if(r.bottom<0){ el.classList.add('is-visible'); if(el===proc){ runProcess(proc);} } });
+  }, 300); });
+
+  function runProcess(sec){
+    if(sec.classList.contains('proc-play')) return;
+    var svg=sec.querySelector('.process-art');
+    if(svg){
+      var paths=[].slice.call(svg.querySelectorAll('path'));
+      paths.forEach(function(pth){ var L=pth.getTotalLength(); pth.style.strokeDasharray=L+' '+L; pth.style.strokeDashoffset=L; });
+      var circles=[].slice.call(svg.querySelectorAll('circle'));
+      var texts=[].slice.call(svg.querySelectorAll('text'));
+      for(var k=0;k<3;k++){
+        circles.slice(k*3,k*3+3).forEach(function(c){ c.classList.add('pg-node'); c.style.setProperty('--pg-delay',(700+k*550)+'ms'); });
+        if(texts[k]){ texts[k].classList.add('pg-label'); texts[k].style.setProperty('--pg-delay',(820+k*550)+'ms'); }
+      }
+      paths.forEach(function(pth){ pth.classList.add('pg-draw'); });
+    }
+    [].slice.call(sec.querySelectorAll('.steps li')).forEach(function(li,i){ li.style.setProperty('--pg-delay',(900+i*550)+'ms'); });
+    // force reflow then play
+    void sec.offsetWidth;
+    sec.classList.add('proc-play');
+  }
+})();
+</script>
+<script>
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video.services-v-video'));
+  if(!vids.length) return;
+  var ua=navigator.userAgent||'';
+  var isSafari=/^((?!chrome|chromium|crios|fxios|edg|opr|android).)*safari/i.test(ua) || (/^Apple/.test(navigator.vendor||'') && !/chrome|chromium|crios|fxios|edg/i.test(ua));
+  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var poster=vids[0].getAttribute('poster');
+  /* Safari fallback: the MP4 sits on a flat #f1f5f7 background. Draw each frame to a canvas and
+     rebuild alpha from the difference to that flat tone, so the V sits on the section background with no disc. */
+  function keyer(v){
+    var wrap=v.parentElement;
+    var c=document.createElement('canvas'); c.width=720; c.height=720;
+    c.className='services-v services-v-canvas'; c.setAttribute('role','img'); c.setAttribute('aria-label',v.getAttribute('aria-label')||'');
+    var ctx=c.getContext('2d',{willReadFrequently:true});
+    var still=new Image(); still.className='services-v services-v-still'; still.alt=''; still.setAttribute('aria-hidden','true'); still.src=poster;
+    var BG=[242,246,248], keyed=false, running=false, raf=0;
+    function showStill(){ if(!still.parentNode) wrap.appendChild(still); still.hidden=false; c.hidden=true; }
+    function drawStill(){
+      if(!still.complete || !still.naturalWidth){ still.onload=drawStill; return; }
+      c.hidden=false; still.hidden=true;
+      ctx.clearRect(0,0,720,720); ctx.drawImage(still,0,0,720,720); /* transparent PNG poster: already has alpha, do not key */
+    }
+    function key(fromPoster){
+      var img;
+      try{ img=ctx.getImageData(0,0,720,720); }catch(e){ return false; }
+      var d=img.data, bg=fromPoster?[243,247,248]:BG;
+      for(var i=0;i<d.length;i+=4){
+        var r=d[i],g=d[i+1],b=d[i+2];
+        var a1=Math.max((bg[0]-r)/bg[0],(bg[1]-g)/bg[1],(bg[2]-b)/bg[2],0);
+        var a2=Math.max((r-bg[0])/(255-bg[0]),(g-bg[1])/(255-bg[1]),(b-bg[2])/(255-bg[2]),0);
+        var a=Math.max(a1,a2);
+        if(a<0.03){ d[i+3]=0; continue; }
+        d[i]=Math.max(0,Math.min(255,(r-(1-a)*bg[0])/a));
+        d[i+1]=Math.max(0,Math.min(255,(g-(1-a)*bg[1])/a));
+        d[i+2]=Math.max(0,Math.min(255,(b-(1-a)*bg[2])/a));
+        d[i+3]=Math.round(Math.min(1,a*1.04)*255);
+      }
+      ctx.putImageData(img,0,0); keyed=true; return true;
+    }
+    function frame(){
+      if(!running) return;
+      if(v.readyState>=2){
+        ctx.clearRect(0,0,720,720);
+        try{ ctx.drawImage(v,0,0,720,720); if(key(false)){ c.hidden=false; still.hidden=true; } }catch(e){}
+      }
+      if(v.requestVideoFrameCallback) v.requestVideoFrameCallback(frame); else raf=requestAnimationFrame(frame);
+    }
+    v.setAttribute('aria-hidden','true'); v.removeAttribute('role'); v.removeAttribute('aria-label');
+    v.classList.add('is-keyed-src');
+    wrap.classList.add('has-canvas');
+    wrap.appendChild(c);
+    c.hidden=true;
+    wrap.appendChild(still); /* transparent poster shows until the first keyed frame */
+    return {
+      posterOnly:function(){ wrap.appendChild(still); drawStill(); },
+      start:function(){ if(running) return; running=true; frame(); },
+      stop:function(){ running=false; if(raf) cancelAnimationFrame(raf); }
+    };
+  }
+  vids.forEach(function(v){
+    v.muted=true; v.defaultMuted=true;
+    var want = isSafari ? v.getAttribute('data-mp4') : v.getAttribute('data-webm');
+    var cur=v.currentSrc||'';
+    if(want && cur.indexOf(want.split('/').pop())===-1){
+      while(v.firstChild) v.removeChild(v.firstChild);
+      v.setAttribute('src', want);
+      v.load();
+    }
+    var k=null;
+    if(isSafari && v.parentElement){ v.parentElement.classList.add('is-mp4'); try{ k=keyer(v); }catch(e){ k=null; } }
+    if(reduce){
+      v.removeAttribute('autoplay'); v.autoplay=false; v.pause(); v.classList.add('is-poster');
+      if(k){ v.classList.add('is-keyed-hide'); k.posterOnly(); }
+      else { try{ v.currentTime=0; }catch(e){} }
+      return;
+    }
+    if(k) v.classList.add('is-keyed-hide');
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if(en.isIntersecting){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); if(k) k.start(); }
+          else { v.pause(); if(k) k.stop(); }
+        });
+      },{threshold:0.05});
+      io.observe(v);
+    } else { var p=v.play(); if(p&&p.catch) p.catch(function(){}); if(k) k.start(); }
+  });
+})();
+</script>
 </body>
 </html>
