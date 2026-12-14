@@ -193,7 +193,7 @@
           <p>A closer look at a website that isn’t bringing in leads, with a prioritized fix list.</p>
           <span class="card-link">Learn more <span aria-hidden="true">↗</span></span>
         </a>
-        <a class="card" data-tex="web" href="https://otv.agency/starter-website/">
+        <a class="card" href="https://otv.agency/starter-website/">
           <span class="card-num">02 / WEB</span>
           <h3>Landing page &amp; Starter website</h3>
           <p>A focused web presence for local service businesses.</p>
@@ -205,19 +205,19 @@
           <p>Content planning and posting for local businesses and nonprofits.</p>
           <span class="card-link">Learn more <span aria-hidden="true">↗</span></span>
         </a>
-        <a class="card" data-tex="video" href="https://otv.agency/video-content/">
+        <a class="card" href="https://otv.agency/video-content/">
           <span class="card-num">04 / VIDEO</span>
           <h3>Video Editing &amp; Content Creation</h3>
           <p>Clipping packages, thumbnails, captions, and production support for your show.</p>
           <span class="card-link">Learn more <span aria-hidden="true">↗</span></span>
         </a>
-        <a class="card" data-tex="brand" href="https://otv.agency/branding-print/">
+        <a class="card" href="https://otv.agency/branding-print/">
           <span class="card-num">05 / BRAND</span>
           <h3>Branding, Marketing &amp; Print</h3>
           <p>Logos, brand boards, and visual identity, plus event displays, business cards, and print.</p>
           <span class="card-link">Learn more <span aria-hidden="true">↗</span></span>
         </a>
-        <div class="card card-cta" data-tex="arcs">
+        <div class="card card-cta">
           <span class="card-num">NOT SURE?</span>
           <h3>Start with a conversation.</h3>
           <p>Tell us about your project and we’ll point you to the right next step.</p>
@@ -619,7 +619,7 @@
 <script>
 /* v4: lazy section backgrounds */
 (function(){
-  var els=[].slice.call(document.querySelectorAll('.services,.process,.faq,.proof,.final'));
+  var els=[].slice.call(document.querySelectorAll('.services,.faq,.final'));
   if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('bg-in')}); return; }
   var io=new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('bg-in'); io.unobserve(x.target); } }); },{rootMargin:'600px 0px'});
   els.forEach(function(e){ io.observe(e); });

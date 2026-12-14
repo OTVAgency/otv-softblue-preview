@@ -365,74 +365,27 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(72,208,232,.9);box-sha
 }
 
 
-/* ===== v4: photographic and abstract section backgrounds (OTV brand library) ===== */
-/* Backgrounds below the fold load only when the section nears the viewport (.bg-in added by script). */
-.services,.process,.faq,.proof,.final{position:relative;isolation:isolate}
-.services::before,.services::after,.proof::before,.final::before{content:"";position:absolute;z-index:-1;pointer-events:none;background-repeat:no-repeat}
+/* ===== v4 flow: soft, feathered accents on the v3 light base ===== */
+/* Each image is a faint layer that fades to nothing at the top and bottom of its section, so the pale base shows through at every boundary. */
+.services,.faq,.final{position:relative;isolation:isolate}
+.services::before,.faq::before,.final::before{content:"";position:absolute;left:0;right:0;z-index:-1;pointer-events:none;background-repeat:no-repeat;background-size:cover;opacity:0;transition:opacity 1.2s ease}
+.services.bg-in::before,.faq.bg-in::before,.final.bg-in::before{opacity:var(--bg-o)}
 
-/* Services intro: creative studio, 90% #FAFDFD wash, fades out before the animated V */
-.services::before{left:0;right:0;top:0;height:560px;
-  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
-.services.bg-in::before{background-image:linear-gradient(rgba(72,208,232,.08),rgba(72,208,232,.08)),linear-gradient(rgba(250,253,253,.84),rgba(250,253,253,.84)),url("assets/bg/creative-studio-m.webp");background-size:auto,auto,cover;background-position:center,center,right top}
-/* Services cards: Lagoon Glass behind the grid */
-.services::after{left:0;right:0;bottom:0;height:72%;
-  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 30%);mask-image:linear-gradient(180deg,transparent 0%,#000 30%)}
-.services.bg-in::after{background-image:linear-gradient(rgba(243,247,248,.38),rgba(243,247,248,.38)),url("assets/bg/lagoon-glass-m.webp");background-size:auto,cover;background-position:center,85% bottom}
-@media (min-width:760px){
-  .services::before{height:640px;
-    -webkit-mask-image:linear-gradient(90deg,#000 30%,rgba(0,0,0,.6) 48%,transparent 62%),linear-gradient(180deg,#000 60%,transparent 100%);-webkit-mask-composite:source-in;
-    mask-image:linear-gradient(90deg,#000 30%,rgba(0,0,0,.6) 48%,transparent 62%),linear-gradient(180deg,#000 60%,transparent 100%);mask-composite:intersect}
-  .services.bg-in::before{background-image:linear-gradient(rgba(72,208,232,.08),rgba(72,208,232,.08)),linear-gradient(rgba(250,253,253,.84),rgba(250,253,253,.84)),url("assets/bg/creative-studio-1920.webp");background-position:center,center,left center}
-  .services::after{height:68%}
-  .services.bg-in::after{background-image:linear-gradient(rgba(243,247,248,.30),rgba(243,247,248,.30)),url("assets/bg/lagoon-glass-1920.webp");background-position:center,right bottom}
-}
+/* Services: Lagoon Glass, faint, behind the card grid */
+.services::before{--bg-o:.8;top:22%;bottom:0;background-position:85% 55%;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 38%,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 38%,#000 62%,transparent 100%)}
+.services.bg-in::before{background-image:url("assets/bg/lagoon-glass-m.webp")}
+@media (min-width:760px){.services.bg-in::before{background-image:url("assets/bg/lagoon-glass-1920.webp");background-position:right 55%;--bg-o:.9}}
 
-/* Service card textures: web = Lagoon Glass, video = Podcast Studio, brand = Branding Workspace, CTA = Paper Arcs */
-.card[data-tex]{overflow:hidden;isolation:isolate}
-.card[data-tex]::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background-repeat:no-repeat;background-size:auto,cover;background-position:center,right bottom}
-.card[data-tex]::before{background-image:linear-gradient(180deg,#fff 44%,rgba(255,255,255,.74) 100%)}
-.services.bg-in .card[data-tex="web"]::before{background-image:linear-gradient(180deg,#fff 40%,rgba(255,255,255,.5) 100%),url("assets/bg/lagoon-glass-900.webp")}
-.services.bg-in .card[data-tex="video"]::before{background-image:linear-gradient(180deg,#fff 46%,rgba(255,255,255,.8) 100%),url("assets/bg/podcast-studio-900.webp")}
-.services.bg-in .card[data-tex="brand"]::before{background-image:linear-gradient(180deg,#fff 46%,rgba(255,255,255,.78) 100%),url("assets/bg/branding-workspace-900.webp");background-position:center,left bottom}
-.services.bg-in .card-cta[data-tex="arcs"]::before{background-image:linear-gradient(180deg,rgba(255,255,255,.95) 40%,rgba(233,248,251,.62) 100%),url("assets/bg/paper-arcs-900.webp");background-position:center,left bottom}
-.card[data-tex]>*{position:relative}
+/* FAQ: Contour Lines, a very faint edge at the bottom */
+.faq::before{--bg-o:.7;top:auto;bottom:0;height:240px;background-position:center bottom;background-size:auto 100%;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 60%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 60%,transparent 100%)}
+.faq.bg-in::before{background-image:url("assets/bg/contour-lines-1920.webp")}
+@media (min-width:760px){.faq::before{background-size:100% auto;height:260px}}
 
-/* Process: Slate Fold dark band (Slate Lagoon B dark tokens) */
-.process{background:#111d24;border-block:0;color:#f5f2ec}
-.process.bg-in{background:linear-gradient(180deg,rgba(17,29,36,.62) 0%,rgba(17,29,36,.30) 55%,rgba(17,29,36,.55) 100%),url("assets/bg/slate-fold-m.webp") 78% center/cover no-repeat,#111d24}
-@media (min-width:760px){.process.bg-in{background:linear-gradient(90deg,rgba(17,29,36,.55) 0%,rgba(17,29,36,.18) 70%),url("assets/bg/slate-fold-1920.webp") right center/cover no-repeat,#111d24}}
-.process .section-head h2{color:#f5f2ec}
-.process .eyebrow{color:#6fd0df}
-.process .eyebrow::before{background:#3fbfd2}
-.process .section-lead{color:#d3dee1}
-.process .sbg{filter:invert(1) hue-rotate(180deg) saturate(1.15)}
-.process .steps li{background:#fff;border-color:rgba(63,191,210,.45);box-shadow:0 18px 40px rgba(0,0,0,.28)}
-.process .steps li .step-num{color:#0c6e84}
-.process .steps li p{color:#3c4c56}
-
-/* FAQ: quiet, Contour Lines along the bottom edge */
-.faq.bg-in{background:url("assets/bg/contour-lines-1920.webp") center bottom/100% auto no-repeat,linear-gradient(180deg,var(--paper-2) 0%,#fff 100%)}
-@media (max-width:759px){.faq.bg-in{background:url("assets/bg/contour-lines-1920.webp") center bottom/220% auto no-repeat,linear-gradient(180deg,var(--paper-2) 0%,#fff 100%)}}
-
-/* Reviews: downtown storefronts, 86% wash, cards stay opaque */
-.proof::before{inset:0}
-.proof.bg-in::before{background-image:linear-gradient(rgba(72,208,232,.08),rgba(72,208,232,.08)),linear-gradient(rgba(250,253,253,.86),rgba(250,253,253,.86)),url("assets/bg/downtown-storefronts-m.webp");background-size:auto,auto,cover;background-position:center,center,left center}
-@media (min-width:760px){.proof.bg-in::before{background-image:linear-gradient(rgba(72,208,232,.08),rgba(72,208,232,.08)),linear-gradient(rgba(250,253,253,.86),rgba(250,253,253,.86)),url("assets/bg/downtown-storefronts-1920.webp");background-position:center,center,center 60%}}
-.proof .quote{background:#fff}
-
-/* Closing CTA: Florida coastline, 80% wash, palms left, button over open water */
-.final::before{inset:0}
-.final.bg-in::before{background-image:linear-gradient(rgba(72,208,232,.08),rgba(72,208,232,.08)),linear-gradient(rgba(250,253,253,.80),rgba(250,253,253,.80)),url("assets/bg/florida-coastline-m.webp");background-size:auto,auto,cover;background-position:center,center,left center}
-@media (min-width:760px){.final.bg-in::before{background-image:linear-gradient(rgba(72,208,232,.08),rgba(72,208,232,.08)),linear-gradient(rgba(250,253,253,.80),rgba(250,253,253,.80)),url("assets/bg/florida-coastline-1920.webp");background-position:center,center,center 55%}}
-.final .cta-note,.final .mail{color:var(--ink-soft)}
-
-
-/* v4: on phones the studio photo sits behind the heading block only (the V stays on a clean ground) */
-@media (max-width:759px){
-  .services::before{display:none}
-  .services .section-head{position:relative}
-  .services .section-head::before{content:"";position:absolute;z-index:-1;left:-20px;right:-20px;top:-36px;bottom:-28px;pointer-events:none;background-repeat:no-repeat;
-    -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 70%,transparent 100%)}
-  .services.bg-in .section-head::before{background-image:linear-gradient(rgba(72,208,232,.08),rgba(72,208,232,.08)),linear-gradient(rgba(250,253,253,.84),rgba(250,253,253,.84)),url("assets/bg/creative-studio-m.webp");background-size:auto,auto,cover;background-position:center,center,right center}
-}
-
+/* Closing CTA: Florida coastline, faint, feathered on every edge */
+.final::before{--bg-o:.30;top:0;bottom:0;background-position:25% center;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 32%,#000 68%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 32%,#000 68%,transparent 100%)}
+.final.bg-in::before{background-image:url("assets/bg/florida-coastline-m.webp")}
+@media (min-width:760px){.final.bg-in::before{background-image:url("assets/bg/florida-coastline-1920.webp");background-position:center 55%;--bg-o:.28}}
+@media (prefers-reduced-motion:reduce){.services::before,.faq::before,.final::before{transition:none}}
