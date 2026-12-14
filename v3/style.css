@@ -327,3 +327,39 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(72,208,232,.9);box-sha
 .sbg-canvas[hidden]{display:none}
 .sbg-v.is-keyed-hide{position:absolute;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none}
 .sbg-on .section-head h2{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* ===== v3i: reviews moved below the FAQ ===== */
+.proof{padding:48px 0 56px;margin-top:0;background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(72,208,232,.16),transparent 65%),linear-gradient(180deg,#fff 0%,var(--paper) 100%);border-top:1px solid rgba(72,208,232,.28)}
+.proof .section-head{margin-bottom:22px}
+@media (min-width:760px){.proof{padding:64px 0 80px;margin-top:0}}
+
+/* ===== v3j: rotating hero headline ===== */
+.hero h1{max-width:none;line-height:1.06}
+.hero h1 .rot{display:inline-grid;vertical-align:baseline;max-width:100%}
+.hero h1 .rot-word{white-space:nowrap}
+@media (max-width:759px){.hero h1{font-size:clamp(32px,9.4vw,44px)}}
+@media (max-width:340px){.hero h1{font-size:8.9vw}}
+.hero h1 .rot-word{grid-area:1/1;font-style:italic;color:#0c6e84;opacity:0;transform:translateY(.22em);transition:opacity .42s ease,transform .42s cubic-bezier(.2,.7,.2,1);padding-right:.06em}
+.hero h1 .rot-word.is-on{opacity:1;transform:none}
+.hero h1 .rot-word.is-out{opacity:0;transform:translateY(-.22em)}
+.hero-sub{margin:22px 0 0;font:700 clamp(20px,2.2vw,26px)/1.25 var(--body);color:var(--ink)}
+.hero .hero-sub + .lede{margin-top:10px;max-width:34em}
+@media (min-width:760px){
+  .hero h1{max-width:none}
+  .hero .hero-sub + .lede{max-width:32em}
+}
+@media (max-width:759px){
+  .hero .cta-row{flex-direction:column;align-items:stretch}
+  .hero .cta-row .btn{flex:0 0 auto;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero h1 .rot-word{transition:none}
+}
+
+/* ===== v3k: hero eyebrow "Creative & business consulting agency" ===== */
+@media (max-width:759px){
+  .hero .eyebrow{font-size:11.5px;letter-spacing:.05em;gap:10px;line-height:1.35}
+}
+@media (max-width:340px){
+  .hero .eyebrow{font-size:10.5px;letter-spacing:.03em}
+}
